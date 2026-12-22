@@ -1,3 +1,4 @@
+![PyPI Downloads](https://img.shields.io/pypi/dm/dstats)
 
 # **dStats**
 
